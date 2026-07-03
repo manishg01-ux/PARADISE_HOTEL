@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Paradise Foods - The Royal Awadhi Experience</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&amp;family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;family=Kalam:wght@400;700&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+  tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        "colors": {
+                "surface-variant": "#e4e2dd",
+                "tertiary-fixed-dim": "#afcdc3",
+                "error-container": "#ffdad6",
+                "tertiary-fixed": "#cbe9df",
+                "primary-container": "#006241",
+                "on-tertiary-fixed": "#04201a",
+                "secondary-fixed": "#97f6c0",
+                "on-error-container": "#93000a",
+                "surface-bright": "#fbf9f4",
+                "inverse-surface": "#30312e",
+                "surface-container-low": "#f5f3ee",
+                "on-tertiary-fixed-variant": "#314c44",
+                "on-background": "#1b1c19",
+                "on-primary-fixed-variant": "#005235",
+                "on-error": "#ffffff",
+                "on-primary": "#ffffff",
+                "on-primary-fixed": "#002113",
+                "on-surface": "#1b1c19",
+                "primary": "#00482f",
+                "tertiary": "#28433c",
+                "surface-tint": "#146b4a",
+                "on-secondary-container": "#007349",
+                "on-secondary-fixed": "#002112",
+                "secondary-container": "#97f6c0",
+                "outline-variant": "#bec9c0",
+                "surface-dim": "#dcdad5",
+                "surface-container-high": "#eae8e3",
+                "surface": "#fbf9f4",
+                "on-tertiary-container": "#b3d1c7",
+                "on-surface-variant": "#3f4943",
+                "error": "#ba1a1a",
+                "tertiary-container": "#405b53",
+                "secondary": "#006c44",
+                "on-primary-container": "#8bdbb1",
+                "on-secondary-fixed-variant": "#005232",
+                "on-secondary": "#ffffff",
+                "surface-container-highest": "#e4e2dd",
+                "primary-fixed": "#a2f3c8",
+                "primary-fixed-dim": "#87d7ad",
+                "background": "#fbf9f4",
+                "surface-container-lowest": "#ffffff",
+                "outline": "#6f7a72",
+                "secondary-fixed-dim": "#7cd9a5",
+                "surface-container": "#f0eee9",
+                "inverse-on-surface": "#f3f1ec",
+                "inverse-primary": "#87d7ad",
+                "on-tertiary": "#ffffff",
+                "paradise-cream": "#f2f0eb",
+                "paradise-green": "#00754A",
+                "starbucks-green": "#006241",
+                "house-green": "#1E3932"
+        },
+        "borderRadius": {
+                "DEFAULT": "0.25rem",
+                "lg": "0.5rem",
+                "xl": "0.75rem",
+                "full": "9999px"
+        },
+        "spacing": {
+                "unit": "8px",
+                "section-gap-desktop": "80px",
+                "gutter": "24px",
+                "container-max": "1280px",
+                "section-gap-mobile": "48px"
+        },
+        "fontFamily": {
+                "display-serif": [
+                        "Lora"
+                ],
+                "headline-h1": [
+                        "Inter"
+                ],
+                "body-md": [
+                        "Inter"
+                ],
+                "headline-h2": [
+                        "Inter"
+                ],
+                "label-sm": [
+                        "Inter"
+                ],
+                "headline-h1-mobile": [
+                        "Inter"
+                ],
+                "body-lg": [
+                        "Inter"
+                ],
+                "script-accent": [
+                        "Kalam"
+                ]
+        },
+        "fontSize": {
+                "display-serif": [
+                        "48px",
+                        {
+                                "lineHeight": "1.1",
+                                "letterSpacing": "-0.01em",
+                                "fontWeight": "600"
+                        }
+                ],
+                "headline-h1": [
+                        "36px",
+                        {
+                                "lineHeight": "1.2",
+                                "letterSpacing": "-0.01em",
+                                "fontWeight": "700"
+                        }
+                ],
+                "body-md": [
+                        "16px",
+                        {
+                                "lineHeight": "1.6",
+                                "letterSpacing": "-0.01em",
+                                "fontWeight": "400"
+                        }
+                ],
+                "headline-h2": [
+                        "24px",
+                        {
+                                "lineHeight": "1.3",
+                                "letterSpacing": "-0.01em",
+                                "fontWeight": "600"
+                        }
+                ],
+                "label-sm": [
+                        "14px",
+                        {
+                                "lineHeight": "1.2",
+                                "letterSpacing": "-0.01em",
+                                "fontWeight": "600"
+                        }
+                ],
+                "headline-h1-mobile": [
+                        "28px",
+                        {
+                                "lineHeight": "1.2",
+                                "letterSpacing": "-0.01em",
+                                "fontWeight": "700"
+                        }
+                ],
+                "body-lg": [
+                        "18px",
+                        {
+                                "lineHeight": "1.6",
+                                "letterSpacing": "-0.01em",
+                                "fontWeight": "400"
+                        }
+                ],
+                "script-accent": [
+                        "20px",
+                        {
+                                "lineHeight": "1.2",
+                                "fontWeight": "400"
+                        }
+                ]
+        }
+},
+    },
+  }
+</script>
+<style>
+        .parallax-bg {
+            background-attachment: fixed;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-size: cover;
+        }
+    </style>
+</head>
+<body class="bg-paradise-cream text-on-background font-body-md antialiased overflow-x-hidden selection:bg-paradise-green selection:text-white">
+<!-- TopNavBar -->
+<header class="w-full sticky top-0 z-50 bg-surface dark:bg-inverse-surface shadow-sm transition-all duration-300" id="main-nav">
+<div class="flex justify-between items-center px-gutter py-4 max-w-container-max mx-auto">
+<a class="font-display-serif text-headline-h2 text-primary dark:text-primary-fixed hover:opacity-80 transition-opacity duration-300" href="#">
+                PARADISE
+            </a>
+<nav class="hidden md:flex items-center gap-8">
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors hover:scale-95 duration-200 active:scale-95" href="menu.html">The Menu</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors hover:scale-95 duration-200 active:scale-95" href="index.html#story">Our Story</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors hover:scale-95 duration-200 active:scale-95" href="booking.html">Reservations</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors hover:scale-95 duration-200 active:scale-95" href="login.html">Login</a>
+</nav>
+<div class="hidden md:flex items-center gap-6">
+<button aria-label="Shopping Bag" class="text-on-surface hover:text-primary transition-colors duration-300">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">shopping_bag</span>
+</button>
+<a class="inline-flex items-center justify-center h-[50px] px-6 rounded-full bg-paradise-green text-white hover:opacity-90 transition-all duration-300 font-label-sm text-label-sm uppercase tracking-wide" href="cart.html">
+                    Order Online
+                </a>
+</div>
+<!-- Mobile Menu Toggle -->
+<button class="md:hidden text-on-surface hover:text-primary transition-colors" id="mobile-menu-btn">
+<span class="material-symbols-outlined text-3xl">menu</span>
+</button>
+</div>
+</header>
+<!-- Mobile Menu Overlay (Hidden by default) -->
+<div class="fixed inset-0 bg-surface/95 backdrop-blur-lg z-[60] hidden flex-col items-center justify-center transition-opacity duration-300 opacity-0" id="mobile-menu">
+<button class="absolute top-6 right-6 text-on-surface hover:text-primary transition-colors" id="close-menu-btn">
+<span class="material-symbols-outlined text-4xl">close</span>
+</button>
+<nav class="flex flex-col items-center gap-8 text-center">
+<a class="font-headline-h2 text-headline-h2 text-on-surface hover:text-primary transition-colors duration-300 mobile-link" href="menu.html">The Menu</a>
+<a class="font-headline-h2 text-headline-h2 text-on-surface hover:text-primary transition-colors duration-300 mobile-link" href="#story">Our Story</a>
+<a class="font-headline-h2 text-headline-h2 text-on-surface hover:text-primary transition-colors duration-300 mobile-link" href="booking.html">Reservations</a>
+<a class="font-headline-h2 text-headline-h2 text-on-surface hover:text-primary transition-colors duration-300 mobile-link" href="#contact">Contact</a>
+<a class="mt-8 inline-flex items-center justify-center h-[50px] px-8 rounded-full bg-paradise-green text-white hover:opacity-90 transition-all duration-300 font-label-sm text-label-sm uppercase tracking-wide mobile-link" href="cart.html">
+                Order Online
+            </a>
+</nav>
+</div>
+<!-- Hero Section -->
+<section class="relative w-full h-screen min-h-[600px] flex items-center justify-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<div class="absolute inset-0 bg-gradient-to-b from-house-green/80 via-house-green/40 to-house-green/90 z-10"></div>
+<video autoplay loop muted playsinline class="absolute inset-0 w-full h-full object-cover z-0">
+  <source src="Biryani_in_copper_bowl_202607031840.mp4" type="video/mp4">
+</video>
+</div>
+<div class="relative z-20 text-center px-gutter max-w-4xl mx-auto flex flex-col items-center">
+<span class="font-label-sm text-label-sm text-secondary-fixed uppercase tracking-wider mb-6 block opacity-0 animate-[fadeInUp_1s_ease-out_0.2s_forwards]">A Legacy of Taste</span>
+<h1 class="font-display-serif text-display-serif md:text-display-serif text-white mb-8 drop-shadow-lg opacity-0 animate-[fadeInUp_1s_ease-out_0.4s_forwards]">
+                THE ROYAL<br/>AWADHI EXPERIENCE
+            </h1>
+<p class="font-body-lg text-body-lg text-white/90 max-w-2xl mx-auto mb-10 opacity-0 animate-[fadeInUp_1s_ease-out_0.6s_forwards]">
+                Immerse yourself in centuries of culinary heritage. Where every grain of rice tells a story, and every spice is a testament to the grand kitchens of the Nizams.
+            </p>
+<div class="opacity-0 animate-[fadeInUp_1s_ease-out_0.8s_forwards]">
+<a class="group relative inline-flex items-center justify-center h-[50px] px-8 rounded-full bg-paradise-green text-white font-label-sm text-label-sm uppercase tracking-wide overflow-hidden transition-all duration-300 hover:scale-105" href="booking.html">
+<span class="relative z-10 font-medium">Reserve a Table</span>
+</a>
+</div>
+</div>
+<div class="absolute bottom-10 left-1/2 -translate-x-1/2 z-20 animate-bounce">
+<a class="text-white/70 hover:text-secondary-fixed transition-colors" href="#heritage">
+<span class="material-symbols-outlined text-3xl font-light">keyboard_arrow_down</span>
+</a>
+</div>
+</section>
+<!-- Shaped by Heritage (Split Section) -->
+<section class="py-section-gap-mobile md:py-section-gap-desktop bg-house-green relative overflow-hidden" id="heritage">
+<div class="max-w-container-max mx-auto px-gutter">
+<div class="flex flex-col lg:flex-row items-stretch gap-12 lg:gap-24">
+<!-- Image Side -->
+<div class="w-full lg:w-1/2 relative min-h-[400px] lg:min-h-[600px] group">
+<div class="absolute inset-0 border border-secondary-fixed/30 translate-x-4 translate-y-4 transition-transform duration-700 group-hover:translate-x-6 group-hover:translate-y-6 rounded-lg"></div>
+<img alt="Spices" class="absolute inset-0 w-full h-full object-cover z-10 grayscale-[20%] group-hover:grayscale-0 transition-all duration-700 rounded-lg" src="images/mughal_kitchen_history_1783084423395.png"/>
+</div>
+<!-- Content Side -->
+<div class="w-full lg:w-1/2 flex flex-col justify-center py-8 lg:py-0 relative z-20">
+<div class="inline-flex items-center gap-4 mb-6">
+<div class="h-px w-12 bg-secondary-fixed"></div>
+<span class="font-label-sm text-label-sm text-secondary-fixed uppercase tracking-wider">Our Story</span>
+</div>
+<h2 class="font-headline-h1 text-headline-h1 text-white mb-8">
+                        SHAPED BY HERITAGE.<br/>
+                        GROUNDED IN FLAVOR.
+                    </h2>
+<div class="space-y-6 text-white/80 font-body-md text-body-md max-w-lg">
+<p>
+                            The desert is not empty; it is pure life. It is the silence screaming, it is resistance made beautiful. Our kitchens are an ecosystem where every leaf, every root, is an act of pure determination, guided by time, light, and movement.
+                        </p>
+<p>
+                            We bring forth the ancestral techniques of slow-cooking, where patience is the primary ingredient. Each dish is a symphony of rare spices, carefully balanced to transport you to an era of unhurried elegance and regal hospitality.
+                        </p>
+</div>
+<div class="mt-12">
+<a class="group inline-flex items-center gap-3 text-secondary-fixed hover:text-white font-label-sm text-label-sm uppercase tracking-wider transition-colors duration-300" href="#biryani-history">
+                            Discover More 
+                            <span class="material-symbols-outlined transition-transform duration-300 group-hover:translate-x-2">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- The Heritage of Biryani -->
+<section class="py-section-gap-mobile md:py-section-gap-desktop bg-surface relative overflow-hidden" id="biryani-history">
+<div class="max-w-container-max mx-auto px-gutter text-center mb-16">
+    <div class="inline-flex items-center gap-4 mb-6 justify-center">
+        <div class="h-px w-12 bg-primary"></div>
+        <span class="font-label-sm text-label-sm text-primary uppercase tracking-wider">Our Signature</span>
+        <div class="h-px w-12 bg-primary"></div>
+    </div>
+    <h2 class="font-headline-h1 text-headline-h1 text-on-surface mb-8">
+        THE HERITAGE OF BIRYANI
+    </h2>
+    <p class="font-body-md text-body-md text-on-surface-variant max-w-3xl mx-auto">
+        Originating in the royal kitchens of the Mughal Empire, Biryani is more than a dish—it is an art form. Layers of fragrant basmati rice, tender marinated meats, and exotic spices are slow-cooked in a sealed handi (Dum Pukht) to lock in the aromas.
+    </p>
+</div>
+<div class="max-w-container-max mx-auto px-gutter">
+    <div class="relative w-full h-[500px] rounded-2xl overflow-hidden shadow-2xl group cursor-pointer mb-12" onclick="window.location.href='menu.html'">
+        <img alt="Hyderabadi Biryani" class="absolute inset-0 w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105" src="images/hyderabadi_biryani_1783084412314.png" />
+        <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"></div>
+        <div class="absolute bottom-8 left-8 right-8 text-left">
+            <h3 class="font-display-serif text-4xl text-white mb-2 group-hover:text-secondary-fixed transition-colors">Experience the Authentic Dum Biryani</h3>
+            <p class="font-body-md text-white/90 max-w-2xl">Saffron, rose water, and 21 secret spices come together in perfect harmony.</p>
+        </div>
+    </div>
+</div>
+</section>
+
+<!-- Signature Symphony (Bento Grid) -->
+<section class="py-section-gap-mobile md:py-section-gap-desktop bg-paradise-cream" id="menu">
+<div class="max-w-container-max mx-auto px-gutter">
+<div class="text-center mb-16 md:mb-24">
+<span class="font-label-sm text-label-sm text-starbucks-green uppercase tracking-wider mb-4 block">The Menu</span>
+<h2 class="font-headline-h1 text-headline-h1 text-starbucks-green">SIGNATURE SYMPHONY</h2>
+<p class="font-body-md text-body-md text-on-surface/70 mt-4 max-w-2xl mx-auto">A curated selection of our most revered dishes, where traditional recipes meet contemporary refinement.</p>
+</div>
+<!-- Bento Grid Layout -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter auto-rows-[300px] md:auto-rows-[400px]">
+<!-- Large Feature Card -->
+<div class="md:col-span-8 md:row-span-2 relative group overflow-hidden border border-outline/20 hover:border-paradise-green transition-colors duration-500 rounded-xl bg-surface-container-low">
+<img alt="Dum Pukht Biryani" class="absolute inset-0 w-full h-full object-cover opacity-90 group-hover:opacity-100 group-hover:scale-105 transition-all duration-1000" data-alt="A beautifully plated portion of Dum Pukht Biryani served in a dark, matte ceramic bowl. The rice is perfectly separate, studded with tender pieces of marinated lamb and garnished with caramelized onions, fresh mint, and toasted cashews. The background is dark and blurred, drawing full focus to the golden hues and intricate textures of the dish under warm, sophisticated lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDnnwwAKbqmCHu7FqnVbwzeS4xRplkzMquxF5Y7R0vSAfrLy08rLEGVT1Tkw7PnTbnVMoJD4VZaqtaZmh3wHAFsNIbX5IsrDtWnm5fjQW-BScMF8lYPBkezrw8OSrkH0it8Y1UDoli-3wSDDQ7ht99EmkHe1goX5hB6AAJiNtH0kcjnXQFjp4Z9Yc154Rd7j6DTgTwsLLTYu4vGYviFFMhI8CJUFGFGvZUAggQ2y8wYjGkRoYT0CoBsFJFxOTGWu1DItIk9SP070DfR"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-8 md:p-12 w-full">
+<div class="flex justify-between items-end">
+<div>
+<span class="px-3 py-1 bg-surface/20 backdrop-blur-md text-white font-label-sm text-label-sm uppercase tracking-wider rounded-full mb-4 inline-block">Signature</span>
+<h3 class="font-headline-h2 text-headline-h2 text-white mb-2">Dum Pukht Biryani</h3>
+<p class="font-body-md text-body-md text-white/80 max-w-md hidden md:block">Slow-cooked in a sealed handi, locking in the aromas of saffron, mace, and tender lamb. A masterpiece of patience.</p>
+</div>
+<div class="text-right">
+<span class="font-headline-h2 text-headline-h2 text-secondary-fixed block mb-4">$45</span>
+<button class="w-12 h-12 rounded-full bg-paradise-green flex items-center justify-center text-white hover:bg-starbucks-green transition-colors duration-300 shadow-md">
+<span class="material-symbols-outlined text-xl">add</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Standard Card 1 -->
+<div class="md:col-span-4 md:row-span-1 relative group overflow-hidden border border-outline/20 hover:border-paradise-green transition-colors duration-500 rounded-xl bg-surface-container-low">
+<img alt="Galouti Kebab" class="absolute inset-0 w-full h-full object-cover opacity-90 group-hover:opacity-100 group-hover:scale-105 transition-all duration-1000" data-alt="A close-up shot of delicate, pan-seared Galouti Kebabs resting on a bed of finely sliced red onions and fresh coriander. The kebabs have a rich, dark brown crust and appear incredibly tender. The setting is minimal and elegant, utilizing a dark slate plate that contrasts with the warm tones of the meat, shot in high-contrast editorial style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCX6tWVHXNdWz3Zudrlbz3EW7BjsYFxHt6wxYCKUtKDjScypxflTQ5WmX4m2B0jaqvE8cUyGYqjUkkHxRbU4592ITMdYhTCRFd4q2kAkFl8oFDiveK8gsBMDTRrUtRaZSQ9j23QHKUEY6zL35tDEBd0p1K8P7ulMpZHqpbqXseXOFExLBdLdT2xobYMmakEGbedYYCY1iW4Ar2Ybq0G-EecIwjSKFq0ICh--kX0HZM9kEumhKVYOjSHzHU9Knaih5kjVS7KSWpRR8QC"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-6 w-full flex justify-between items-end">
+<div>
+<h3 class="font-headline-h2 text-headline-h2 text-white mb-1">Galouti Kebab</h3>
+<span class="font-label-sm text-label-sm text-white/70 uppercase tracking-wider">Appetizer</span>
+</div>
+<span class="font-body-lg text-body-lg font-bold text-secondary-fixed">$22</span>
+</div>
+</div>
+<!-- Standard Card 2 -->
+<div class="md:col-span-4 md:row-span-1 relative group overflow-hidden border border-outline/20 hover:border-paradise-green transition-colors duration-500 rounded-xl bg-surface-container-low">
+<img alt="Dal Bukhara" class="absolute inset-0 w-full h-full object-cover opacity-90 group-hover:opacity-100 group-hover:scale-105 transition-all duration-1000" data-alt="A rustic yet refined presentation of creamy, dark Dal Bukhara served in a small copper pot, finished with a swirl of fresh cream and a pat of white butter melting on top. Served alongside crisp, flaky naan bread on a dark wooden surface. The mood is warm, comforting, and deeply rooted in traditional luxury dining." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC3384PyZ0JAD0KpoJIQRiHbFsS8E3SBIo0ySH8_r0qXgEpWdx_5gtv82AyFIwzrh_w2exoefJ1zufFIcW_ZW79WM_3rTtE4SETvLsQ1j6DTHg0lWOsLd13AcBmeXqa5rf3F-k_TGHQ9a6i0Emsc8gjMhQ-WG06cLYTp_WUSveP8JXprJ7UtllsVHAxYBaj4DWgDlgFFxoX-yo2Li53F2hlwF-QbQDEfyXEbcYWTk5CIreEEB7M96ObH3GzrQgd8IC3mFLIWpYZhtg6"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-6 w-full flex justify-between items-end">
+<div>
+<h3 class="font-headline-h2 text-headline-h2 text-white mb-1">Dal Makhani</h3>
+<span class="font-label-sm text-label-sm text-white/70 uppercase tracking-wider">Vegetarian</span>
+</div>
+<span class="font-body-lg text-body-lg font-bold text-secondary-fixed">$18</span>
+</div>
+</div>
+</div>
+<div class="text-center mt-12">
+<a class="inline-flex items-center justify-center h-[50px] px-8 rounded-full border-2 border-paradise-green text-paradise-green hover:bg-paradise-green hover:text-white transition-all duration-300 font-label-sm text-label-sm uppercase tracking-wide" href="#menu-full">
+                    View Full Menu
+                </a>
+</div>
+</div>
+</section>
+<!-- The Atmosphere (Video/Image Background CTA) -->
+<section class="relative py-section-gap-mobile md:py-section-gap-desktop flex items-center justify-center overflow-hidden" id="reservations">
+<div class="absolute inset-0 z-0">
+<div class="absolute inset-0 bg-house-green/80 z-10"></div>
+<!-- Using an image here as a fallback for video, stylized heavily -->
+<div class="parallax-bg w-full h-full scale-110" data-alt="An expansive, wide-angle shot of a luxurious restaurant interior designed with modern minimalist lines but accented with subtle Mughal architectural motifs, like soft arches. The space is dimly lit with warm, ambient lighting glowing from brass fixtures, casting elegant reflections on dark polished wood and plush upholstery. The atmosphere is intimate, sophisticated, and exclusive." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDtFeBfH0dff_k4Y9qNSktGR_Ifti4j1HE6NjQFZSvPp4t5t_m2oapAmGcZXBs_738J90k_jbXCkpvC9pjxBbxyW1ud6F0wrM2eAp7A7lt66HP3l-DP4O56DhcG_OL4RL2YwN9dVxmlNXJrmmGzjHbO1DKon6GGCSyasYBOGwa0mvwEvU5IA2A4-rPYiHtMoWb8YfhnPUWzjorhyvLJqM1Q-vDQaRngzxXmfT7GavwNrblfwZY3PwCpBR45hmot28DE90c25ouwhDid');"></div>
+</div>
+<div class="relative z-20 max-w-3xl mx-auto px-gutter text-center">
+<h2 class="font-headline-h1-mobile md:font-headline-h1 text-headline-h1-mobile md:text-headline-h1 text-white mb-6">THE ATMOSPHERE</h2>
+<p class="font-body-lg text-body-lg text-white/90 mb-12">
+                Where ambiance is built through time and presence. Join us for an evening of unparalleled hospitality, where every detail is curated to create moments that linger long after the meal is finished.
+            </p>
+<form class="flex flex-col md:flex-row gap-4 max-w-2xl mx-auto mb-8 bg-surface/10 backdrop-blur-md p-4 border border-white/20 rounded-xl">
+<div class="flex-1 relative">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-white/70">calendar_today</span>
+<input class="w-full bg-surface-container-highest/20 border border-white/30 rounded-full focus:border-secondary-fixed text-white py-3 pl-12 pr-4 outline-none transition-colors font-body-md text-body-md [&amp;::-webkit-calendar-picker-indicator]:filter [&amp;::-webkit-calendar-picker-indicator]:invert" type="date"/>
+</div>
+<div class="flex-1 relative">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-white/70">group</span>
+<select class="w-full bg-surface-container-highest/20 border border-white/30 rounded-full focus:border-secondary-fixed text-white py-3 pl-12 pr-4 outline-none transition-colors font-body-md text-body-md appearance-none">
+<option class="bg-house-green" value="2">2 Guests</option>
+<option class="bg-house-green" value="4">4 Guests</option>
+<option class="bg-house-green" value="6">6 Guests</option>
+<option class="bg-house-green" value="8+">8+ Guests</option>
+</select>
+</div>
+<button class="h-[50px] px-8 rounded-full bg-paradise-green text-white font-label-sm text-label-sm uppercase tracking-wide hover:opacity-90 transition-colors duration-300 whitespace-nowrap" type="button">
+                    Find Table
+                </button>
+</form>
+<p class="font-label-sm text-label-sm text-white/70 uppercase tracking-widest">Walk-ins welcome based on availability</p>
+</div>
+</section>
+<!-- Floating Frap Button -->
+<button class="fixed bottom-24 md:bottom-8 right-8 w-16 h-16 bg-paradise-green rounded-full shadow-lg flex items-center justify-center text-white hover:scale-110 transition-transform duration-300 z-50 group">
+<span class="material-symbols-outlined text-3xl group-hover:rotate-12 transition-transform duration-300">coffee</span>
+</button>
+<!-- Footer -->
+<footer class="bg-primary dark:bg-primary-container text-on-primary dark:text-on-primary-container py-section-gap-mobile md:py-section-gap-desktop flex flex-col items-center gap-8 w-full mt-auto">
+<div class="flex flex-col items-center text-center">
+<span class="font-display-serif text-headline-h2 text-secondary-fixed mb-4">PARADISE</span>
+<p class="font-body-md text-body-md opacity-80 max-w-sm mb-8">
+            Driven by a passion for authentic flavors and genuine hospitality, we create memorable dining experiences spanning centuries of culinary craft.
+        </p>
+</div>
+<div class="flex flex-wrap justify-center gap-8 font-body-md text-body-md">
+<a class="opacity-80 hover:opacity-100 hover:text-secondary-fixed transition-colors" href="#">Privacy Policy</a>
+<a class="opacity-80 hover:opacity-100 hover:text-secondary-fixed transition-colors" href="#">Terms of Service</a>
+<a class="opacity-80 hover:opacity-100 hover:text-secondary-fixed transition-colors" href="#">Accessibility</a>
+</div>
+<div class="text-center mt-4">
+<p class="font-body-md text-body-md opacity-60">© 2024 Paradise Foods. All rights reserved.</p>
+</div>
+</footer>
+<!-- BottomNavBar for Mobile -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center h-16 px-4 md:hidden bg-surface-container dark:bg-surface-container-highest shadow-lg rounded-t-xl">
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:bg-surface-variant p-2 rounded-lg" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="font-label-sm text-label-sm">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:bg-surface-variant p-2 rounded-lg" href="menu.html">
+<span class="material-symbols-outlined">restaurant_menu</span>
+<span class="font-label-sm text-label-sm">Menu</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-secondary-container text-on-secondary-container rounded-full px-4 py-1" href="booking.html">
+<span class="material-symbols-outlined">event_available</span>
+<span class="font-label-sm text-label-sm">Book</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:bg-surface-variant p-2 rounded-lg" href="#contact">
+<span class="material-symbols-outlined">contact_support</span>
+<span class="font-label-sm text-label-sm">Contact</span>
+</a>
+</nav>
+<style>
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+    </style>
+<script>
+        // Simple script for mobile menu
+        document.addEventListener('DOMContentLoaded', () => {
+            const mobileBtn = document.getElementById('mobile-menu-btn');
+            const closeBtn = document.getElementById('close-menu-btn');
+            const mobileMenu = document.getElementById('mobile-menu');
+            const mobileLinks = document.querySelectorAll('.mobile-link');
+
+            function toggleMenu() {
+                const isHidden = mobileMenu.classList.contains('hidden');
+                if (isHidden) {
+                    mobileMenu.classList.remove('hidden');
+                    // Slight delay to allow display block to apply before animating opacity
+                    setTimeout(() => {
+                        mobileMenu.classList.remove('opacity-0');
+                    }, 10);
+                    document.body.style.overflow = 'hidden';
+                } else {
+                    mobileMenu.classList.add('opacity-0');
+                    setTimeout(() => {
+                        mobileMenu.classList.add('hidden');
+                    }, 300);
+                    document.body.style.overflow = '';
+                }
+            }
+
+            mobileBtn.addEventListener('click', toggleMenu);
+            closeBtn.addEventListener('click', toggleMenu);
+            mobileLinks.forEach(link => link.addEventListener('click', toggleMenu));
+        });
+    </script>
+</body></html>

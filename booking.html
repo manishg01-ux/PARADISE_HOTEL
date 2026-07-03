@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Paradise Foods - Reservation</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;family=Lora:wght@400;500;600;700&amp;family=Kalam:wght@400;700&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+  tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        "colors": {
+                "surface-variant": "#e4e2dd",
+                "tertiary-fixed-dim": "#afcdc3",
+                "error-container": "#ffdad6",
+                "tertiary-fixed": "#cbe9df",
+                "primary-container": "#006241",
+                "on-tertiary-fixed": "#04201a",
+                "secondary-fixed": "#97f6c0",
+                "on-error-container": "#93000a",
+                "surface-bright": "#fbf9f4",
+                "inverse-surface": "#30312e",
+                "surface-container-low": "#f5f3ee",
+                "on-tertiary-fixed-variant": "#314c44",
+                "on-background": "#1b1c19",
+                "on-primary-fixed-variant": "#005235",
+                "on-error": "#ffffff",
+                "on-primary": "#ffffff",
+                "on-primary-fixed": "#002113",
+                "on-surface": "#1b1c19",
+                "primary": "#00482f",
+                "tertiary": "#28433c",
+                "surface-tint": "#146b4a",
+                "on-secondary-container": "#007349",
+                "on-secondary-fixed": "#002112",
+                "secondary-container": "#97f6c0",
+                "outline-variant": "#bec9c0",
+                "surface-dim": "#dcdad5",
+                "surface-container-high": "#eae8e3",
+                "surface": "#fbf9f4",
+                "on-tertiary-container": "#b3d1c7",
+                "on-surface-variant": "#3f4943",
+                "error": "#ba1a1a",
+                "tertiary-container": "#405b53",
+                "secondary": "#006c44",
+                "on-primary-container": "#8bdbb1",
+                "on-secondary-fixed-variant": "#005232",
+                "on-secondary": "#ffffff",
+                "surface-container-highest": "#e4e2dd",
+                "primary-fixed": "#a2f3c8",
+                "primary-fixed-dim": "#87d7ad",
+                "background": "#f2f0eb",
+                "surface-container-lowest": "#ffffff",
+                "outline": "#6f7a72",
+                "secondary-fixed-dim": "#7cd9a5",
+                "surface-container": "#f0eee9",
+                "inverse-on-surface": "#f3f1ec",
+                "inverse-primary": "#87d7ad",
+                "on-tertiary": "#ffffff",
+                "green-accent": "#00754A"
+        },
+        "borderRadius": {
+                "DEFAULT": "0.25rem",
+                "lg": "0.5rem",
+                "xl": "0.75rem",
+                "2xl": "12px",
+                "full": "9999px"
+        },
+        "spacing": {
+                "unit": "8px",
+                "section-gap-desktop": "80px",
+                "gutter": "24px",
+                "container-max": "1280px",
+                "section-gap-mobile": "48px"
+        },
+        "fontFamily": {
+                "display-serif": [
+                        "Lora"
+                ],
+                "headline-h1": [
+                        "Inter"
+                ],
+                "body-md": [
+                        "Inter"
+                ],
+                "headline-h2": [
+                        "Inter"
+                ],
+                "label-sm": [
+                        "Inter"
+                ],
+                "headline-h1-mobile": [
+                        "Inter"
+                ],
+                "body-lg": [
+                        "Inter"
+                ],
+                "script-accent": [
+                        "Kalam"
+                ]
+        },
+        "fontSize": {
+                "display-serif": [
+                        "48px",
+                        {
+                                "lineHeight": "1.1",
+                                "letterSpacing": "-0.01em",
+                                "fontWeight": "600"
+                        }
+                ],
+                "headline-h1": [
+                        "36px",
+                        {
+                                "lineHeight": "1.2",
+                                "letterSpacing": "-0.01em",
+                                "fontWeight": "700"
+                        }
+                ],
+                "body-md": [
+                        "16px",
+                        {
+                                "lineHeight": "1.6",
+                                "letterSpacing": "-0.01em",
+                                "fontWeight": "400"
+                        }
+                ],
+                "headline-h2": [
+                        "24px",
+                        {
+                                "lineHeight": "1.3",
+                                "letterSpacing": "-0.01em",
+                                "fontWeight": "600"
+                        }
+                ],
+                "label-sm": [
+                        "14px",
+                        {
+                                "lineHeight": "1.2",
+                                "letterSpacing": "0.02em",
+                                "fontWeight": "600"
+                        }
+                ],
+                "headline-h1-mobile": [
+                        "28px",
+                        {
+                                "lineHeight": "1.2",
+                                "letterSpacing": "-0.01em",
+                                "fontWeight": "700"
+                        }
+                ],
+                "body-lg": [
+                        "18px",
+                        {
+                                "lineHeight": "1.6",
+                                "letterSpacing": "-0.01em",
+                                "fontWeight": "400"
+                        }
+                ],
+                "script-accent": [
+                        "20px",
+                        {
+                                "lineHeight": "1.2",
+                                "fontWeight": "400"
+                        }
+                ]
+        }
+},
+    },
+  }
+</script>
+<style>
+        body {
+            background-color: theme('colors.background');
+            color: theme('colors.on-background');
+        }
+        .glass-panel {
+            background: rgba(255, 255, 255, 1);
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+        }
+        .date-btn.active {
+            border-color: theme('colors.green-accent');
+            background-color: theme('colors.green-accent');
+            color: theme('colors.on-primary');
+        }
+        .date-btn.active span {
+            color: theme('colors.on-primary');
+        }
+        .time-btn.active {
+            background-color: theme('colors.green-accent');
+            color: theme('colors.on-primary');
+            border-color: theme('colors.green-accent');
+        }
+    </style>
+</head>
+<body class="antialiased min-h-screen relative flex flex-col items-center justify-center pt-20">
+<!-- Background Image with Overlay -->
+<div class="fixed inset-0 z-0 hidden">
+<img class="w-full h-full object-cover" data-alt="A cinematic, softly lit view of an elegant restaurant interior. Rich mahogany wood, subtle gold accents, and lush emerald green velvet seating. High-contrast editorial style lighting with deep shadows and warm highlights, conveying a sense of quiet luxury." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBhQb4TVrzz4LuO0lJt6i6h9O1TQrMJEhf9gammLEJTrHRoA6clc58Cs15S1lgRfUQj4zLtIkQhQvhVsbXFPrOyKzC4thBz4j45pXSPtEgNB9r-M0xV0fh_V580yImRdFmskXJ6BzTf8_oCZapSB4zLXhrts9C_kkGVQYOfYKM0S9B6ClxgsmKR6WLQBLDqD0a5iT_ni4Jwm4hetkb_Y5806j4teY7tkqMpy1m_Q2E2yEnOiVWY4qHjCD9se1xi02wl8JR3evLvLMGs"/>
+<div class="absolute inset-0 bg-smoked-wood/40 backdrop-blur-[2px]"></div>
+</div>
+<!-- Top Navigation (Shared Component) -->
+<nav class="w-full sticky top-0 z-50 bg-surface dark:bg-inverse-surface shadow-sm">
+<div class="flex justify-between items-center px-gutter py-4 max-w-container-max mx-auto">
+<div class="flex items-center gap-8 hidden md:flex">
+<a class="text-on-surface-variant hover:text-primary transition-colors font-body-md text-body-md hover:scale-95 duration-200 active:scale-95" href="index.html">Home</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-body-md text-body-md hover:scale-95 duration-200 active:scale-95" href="menu.html">The Menu</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-body-md text-body-md hover:scale-95 duration-200 active:scale-95" href="index.html#story">Our Story</a>
+</div>
+<a href="index.html" class="text-center font-display-serif text-headline-h2 text-primary dark:text-primary-fixed hover:opacity-80 transition-opacity">
+            Paradise Foods
+        </a>
+<div class="flex items-center gap-8 hidden md:flex">
+<a class="text-primary font-bold border-b-2 border-primary pb-1 font-body-md text-body-md hover:scale-95 transition-transform duration-200 active:scale-95" href="booking.html">Reservations</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-body-md text-body-md hover:scale-95 duration-200 active:scale-95" href="login.html">Login</a>
+<a class="px-4 py-2 bg-primary text-on-primary rounded-full font-label-sm text-label-sm hover:scale-95 transition-transform duration-200 active:scale-95" href="cart.html">Order Online</a>
+</div>
+<div class="md:hidden flex items-center">
+<button class="material-symbols-outlined text-primary">menu</button>
+</div>
+</div>
+</nav>
+<!-- Main Content Container -->
+<main class="relative z-10 w-full max-w-3xl mx-auto px-gutter md:px-0 py-12 flex-grow">
+<!-- Reservation Modal/Card -->
+<div class="glass-panel rounded-2xl overflow-hidden border border-outline-variant">
+<!-- Header -->
+<div class="px-8 py-10 text-center border-b border-outline-variant">
+<h1 class="font-headline-h1 text-headline-h1 text-on-surface mb-2">Reserve Your Table</h1>
+<p class="font-body-md text-body-md text-on-surface-variant">An exquisite dining experience awaits.</p>
+</div>
+<div class="p-8 md:p-12 space-y-12">
+<!-- Atmosphere Selection -->
+<section>
+<h2 class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant mb-6">Select Atmosphere</h2>
+<div class="grid grid-cols-2 gap-4">
+<button class="atm-btn active py-4 px-6 border-2 border-green-accent bg-green-accent/10 rounded-xl flex flex-col items-center justify-center gap-2 transition-all group">
+<span class="material-symbols-outlined text-green-accent text-3xl group-hover:scale-110 transition-transform">deck</span>
+<span class="font-label-sm text-label-sm uppercase text-on-surface">The Courtyard</span>
+</button>
+<button class="atm-btn py-4 px-6 border border-outline-variant hover:border-green-accent rounded-xl flex flex-col items-center justify-center gap-2 transition-all group">
+<span class="material-symbols-outlined text-on-surface-variant group-hover:text-green-accent text-3xl group-hover:scale-110 transition-transform">local_dining</span>
+<span class="font-label-sm text-label-sm uppercase text-on-surface-variant group-hover:text-on-surface">The Emerald Room</span>
+</button>
+</div>
+</section>
+<!-- Date & Time Selection -->
+<section class="grid md:grid-cols-2 gap-12">
+<!-- Date -->
+<div>
+<div class="flex justify-between items-center mb-6">
+<h2 class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">Date</h2>
+<span class="font-body-md text-body-md text-on-surface-variant">November 2024</span>
+</div>
+<div class="grid grid-cols-4 gap-3">
+<button class="date-btn py-3 border border-outline-variant rounded-full text-center transition-colors hover:border-green-accent flex flex-col items-center justify-center h-20">
+<span class="block font-label-sm text-label-sm text-on-surface-variant mb-1">Thu</span>
+<span class="block font-headline-h2 text-headline-h2 text-on-surface">14</span>
+</button>
+<button class="date-btn active py-3 border rounded-full text-center transition-colors flex flex-col items-center justify-center h-20">
+<span class="block font-label-sm text-label-sm mb-1">Fri</span>
+<span class="block font-headline-h2 text-headline-h2">15</span>
+</button>
+<button class="date-btn py-3 border border-outline-variant rounded-full text-center transition-colors hover:border-green-accent flex flex-col items-center justify-center h-20">
+<span class="block font-label-sm text-label-sm text-on-surface-variant mb-1">Sat</span>
+<span class="block font-headline-h2 text-headline-h2 text-on-surface">16</span>
+</button>
+<button class="date-btn py-3 border border-outline-variant rounded-full text-center transition-colors hover:border-green-accent flex flex-col items-center justify-center h-20">
+<span class="block font-label-sm text-label-sm text-on-surface-variant mb-1">Sun</span>
+<span class="block font-headline-h2 text-headline-h2 text-on-surface">17</span>
+</button>
+</div>
+</div>
+<!-- Time -->
+<div>
+<h2 class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant mb-6">Time</h2>
+<div class="grid grid-cols-3 gap-3">
+<button class="time-btn py-2 px-4 border border-outline-variant rounded-full font-label-sm text-label-sm text-on-surface hover:border-green-accent transition-colors">18:00</button>
+<button class="time-btn py-2 px-4 border border-outline-variant rounded-full font-label-sm text-label-sm text-on-surface hover:border-green-accent transition-colors opacity-50 cursor-not-allowed">18:30</button>
+<button class="time-btn py-2 px-4 border border-outline-variant rounded-full font-label-sm text-label-sm text-on-surface hover:border-green-accent transition-colors">19:00</button>
+<button class="time-btn py-2 px-4 border border-outline-variant rounded-full font-label-sm text-label-sm text-on-surface hover:border-green-accent transition-colors">19:30</button>
+<button class="time-btn active py-2 px-4 border rounded-full font-label-sm text-label-sm transition-colors">20:00</button>
+<button class="time-btn py-2 px-4 border border-outline-variant rounded-full font-label-sm text-label-sm text-on-surface hover:border-green-accent transition-colors">20:30</button>
+</div>
+</div>
+</section>
+<!-- Guests -->
+<section class="flex items-center justify-between py-6 border-t border-b border-outline-variant">
+<div>
+<h2 class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant mb-1">Guests</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">For larger parties, please contact us directly.</p>
+</div>
+<div class="flex items-center gap-6">
+<button id="guest-minus" class="w-10 h-10 rounded-full border border-outline-variant flex items-center justify-center text-on-surface hover:border-green-accent hover:text-green-accent transition-colors">
+<span class="material-symbols-outlined">remove</span>
+</button>
+<span id="guest-count" class="font-headline-h2 text-headline-h2 text-on-surface w-8 text-center">2</span>
+<button id="guest-plus" class="w-10 h-10 rounded-full border border-outline-variant flex items-center justify-center text-on-surface hover:border-green-accent hover:text-green-accent transition-colors">
+<span class="material-symbols-outlined">add</span>
+</button>
+</div>
+</section>
+<!-- Action -->
+<div class="pt-4">
+<button id="confirm-btn" class="w-full py-4 bg-green-accent text-on-primary font-label-sm text-label-sm uppercase tracking-wider hover:opacity-90 transition-opacity duration-300 rounded-full relative overflow-hidden">
+                        <span id="confirm-text">Confirm Royal Booking</span>
+                    </button>
+<div id="success-msg" class="hidden text-center mt-6 fade-in">
+<p class="font-display-serif text-2xl text-primary mb-2">Table Reserved</p>
+<p class="font-body-md text-on-surface-variant">We look forward to hosting you.</p>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer (Shared Component) -->
+<footer class="w-full mt-auto bg-primary dark:bg-primary-container text-on-primary dark:text-on-primary-container">
+<div class="flex flex-col items-center gap-8 py-section-gap-mobile md:py-section-gap-desktop px-gutter w-full max-w-container-max mx-auto">
+<div class="font-display-serif text-headline-h2 text-secondary-fixed">
+            Paradise Foods
+        </div>
+<div class="flex flex-wrap justify-center gap-6">
+<a class="font-body-md text-body-md text-on-primary opacity-80 hover:opacity-100 hover:text-secondary-fixed transition-colors active:opacity-70" href="#">Privacy Policy</a>
+<a class="font-body-md text-body-md text-on-primary opacity-80 hover:opacity-100 hover:text-secondary-fixed transition-colors active:opacity-70" href="#">Terms of Service</a>
+<a class="font-body-md text-body-md text-on-primary opacity-80 hover:opacity-100 hover:text-secondary-fixed transition-colors active:opacity-70" href="#">Accessibility</a>
+</div>
+<div class="font-body-md text-body-md text-on-primary opacity-60 text-center">
+            © 2024 Paradise Foods. All rights reserved.
+        </div>
+</div>
+</footer>
+<!-- Bottom Nav (Mobile) -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center h-16 px-4 md:hidden bg-surface-container dark:bg-surface-container-highest shadow-lg rounded-t-xl">
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:bg-surface-variant w-16 h-14 rounded-xl transition-colors active:scale-95" href="#">
+<span class="material-symbols-outlined mb-1 text-xl">home</span>
+<span class="font-label-sm text-[10px]">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:bg-surface-variant w-16 h-14 rounded-xl transition-colors active:scale-95" href="#">
+<span class="material-symbols-outlined mb-1 text-xl">restaurant_menu</span>
+<span class="font-label-sm text-[10px]">Menu</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-secondary-container text-on-secondary-container rounded-full px-4 py-1 hover:bg-surface-variant transition-colors active:scale-95" href="#">
+<span class="material-symbols-outlined mb-1 text-xl">event_available</span>
+<span class="font-label-sm text-[10px] font-bold">Book</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:bg-surface-variant w-16 h-14 rounded-xl transition-colors active:scale-95" href="#">
+<span class="material-symbols-outlined mb-1 text-xl">contact_support</span>
+<span class="font-label-sm text-[10px]">Contact</span>
+</a>
+</nav>
+
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+    // Atmosphere selection
+    const atmBtns = document.querySelectorAll('.atm-btn');
+    atmBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+            atmBtns.forEach(b => {
+                b.classList.remove('border-2', 'border-green-accent', 'bg-green-accent/10', 'active');
+                b.classList.add('border', 'border-outline-variant');
+                b.querySelector('.material-symbols-outlined').classList.remove('text-green-accent');
+                b.querySelector('.material-symbols-outlined').classList.add('text-on-surface-variant');
+                b.querySelector('span:nth-child(2)').classList.remove('text-on-surface');
+                b.querySelector('span:nth-child(2)').classList.add('text-on-surface-variant');
+            });
+            btn.classList.add('border-2', 'border-green-accent', 'bg-green-accent/10', 'active');
+            btn.classList.remove('border', 'border-outline-variant');
+            btn.querySelector('.material-symbols-outlined').classList.add('text-green-accent');
+            btn.querySelector('.material-symbols-outlined').classList.remove('text-on-surface-variant');
+            btn.querySelector('span:nth-child(2)').classList.add('text-on-surface');
+            btn.querySelector('span:nth-child(2)').classList.remove('text-on-surface-variant');
+        });
+    });
+
+    // Date selection
+    const dateBtns = document.querySelectorAll('.date-btn');
+    dateBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+            dateBtns.forEach(b => {
+                b.classList.remove('active', 'border-green-accent', 'border-2');
+                b.classList.add('border-outline-variant', 'border');
+            });
+            btn.classList.add('active', 'border-green-accent', 'border-2');
+            btn.classList.remove('border-outline-variant', 'border');
+        });
+    });
+
+    // Time selection
+    const timeBtns = document.querySelectorAll('.time-btn');
+    timeBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+            if (btn.classList.contains('cursor-not-allowed')) return;
+            timeBtns.forEach(b => {
+                if (!b.classList.contains('cursor-not-allowed')) {
+                    b.classList.remove('active', 'border-green-accent', 'bg-green-accent', 'text-white');
+                    b.classList.add('border-outline-variant', 'border', 'text-on-surface');
+                }
+            });
+            btn.classList.add('active', 'border-green-accent', 'bg-green-accent', 'text-white');
+            btn.classList.remove('border-outline-variant', 'text-on-surface');
+        });
+    });
+
+    // Guest selection
+    const countEl = document.getElementById('guest-count');
+    let count = parseInt(countEl.textContent);
+    document.getElementById('guest-minus').addEventListener('click', () => {
+        if (count > 1) { count--; countEl.textContent = count; }
+    });
+    document.getElementById('guest-plus').addEventListener('click', () => {
+        if (count < 8) { count++; countEl.textContent = count; }
+    });
+
+    // Confirm booking
+    const confirmBtn = document.getElementById('confirm-btn');
+    const confirmText = document.getElementById('confirm-text');
+    const successMsg = document.getElementById('success-msg');
+    
+    confirmBtn.addEventListener('click', () => {
+        confirmBtn.disabled = true;
+        confirmText.textContent = "Processing...";
+        confirmBtn.classList.add('opacity-50');
+        
+        setTimeout(() => {
+            confirmBtn.classList.add('hidden');
+            successMsg.classList.remove('hidden');
+        }, 1500);
+    });
+});
+</script>
+</body>
+</html>

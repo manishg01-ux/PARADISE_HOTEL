@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>The Royal Feast - Paradise Foods</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;family=Lora:wght@600&amp;family=Kalam:wght@400&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+  tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        "colors": {
+                "surface-variant": "#e4e2dd",
+                "tertiary-fixed-dim": "#afcdc3",
+                "error-container": "#ffdad6",
+                "tertiary-fixed": "#cbe9df",
+                "primary-container": "#006241",
+                "on-tertiary-fixed": "#04201a",
+                "secondary-fixed": "#97f6c0",
+                "on-error-container": "#93000a",
+                "surface-bright": "#fbf9f4",
+                "inverse-surface": "#30312e",
+                "surface-container-low": "#f5f3ee",
+                "on-tertiary-fixed-variant": "#314c44",
+                "on-background": "#1b1c19",
+                "on-primary-fixed-variant": "#005235",
+                "on-error": "#ffffff",
+                "on-primary": "#ffffff",
+                "on-primary-fixed": "#002113",
+                "on-surface": "#1b1c19",
+                "primary": "#00482f",
+                "tertiary": "#28433c",
+                "surface-tint": "#146b4a",
+                "on-secondary-container": "#007349",
+                "on-secondary-fixed": "#002112",
+                "secondary-container": "#97f6c0",
+                "outline-variant": "#bec9c0",
+                "surface-dim": "#dcdad5",
+                "surface-container-high": "#eae8e3",
+                "surface": "#fbf9f4",
+                "on-tertiary-container": "#b3d1c7",
+                "on-surface-variant": "#3f4943",
+                "error": "#ba1a1a",
+                "tertiary-container": "#405b53",
+                "secondary": "#006c44",
+                "on-primary-container": "#8bdbb1",
+                "on-secondary-fixed-variant": "#005232",
+                "on-secondary": "#ffffff",
+                "surface-container-highest": "#e4e2dd",
+                "primary-fixed": "#a2f3c8",
+                "primary-fixed-dim": "#87d7ad",
+                "background": "#fbf9f4",
+                "surface-container-lowest": "#ffffff",
+                "outline": "#6f7a72",
+                "secondary-fixed-dim": "#7cd9a5",
+                "surface-container": "#f0eee9",
+                "inverse-on-surface": "#f3f1ec",
+                "inverse-primary": "#87d7ad",
+                "on-tertiary": "#ffffff"
+        },
+        "borderRadius": {
+                "DEFAULT": "0.25rem",
+                "lg": "0.5rem",
+                "xl": "0.75rem",
+                "full": "9999px"
+        },
+        "spacing": {
+                "unit": "8px",
+                "section-gap-desktop": "80px",
+                "gutter": "24px",
+                "container-max": "1280px",
+                "section-gap-mobile": "48px"
+        },
+        "fontFamily": {
+                "display-serif": [
+                        "Lora"
+                ],
+                "headline-h1": [
+                        "Inter"
+                ],
+                "body-md": [
+                        "Inter"
+                ],
+                "headline-h2": [
+                        "Inter"
+                ],
+                "label-sm": [
+                        "Inter"
+                ],
+                "headline-h1-mobile": [
+                        "Inter"
+                ],
+                "body-lg": [
+                        "Inter"
+                ],
+                "script-accent": [
+                        "Kalam"
+                ]
+        },
+        "fontSize": {
+                "display-serif": [
+                        "48px",
+                        {
+                                "lineHeight": "1.1",
+                                "letterSpacing": "-0.01em",
+                                "fontWeight": "600"
+                        }
+                ],
+                "headline-h1": [
+                        "36px",
+                        {
+                                "lineHeight": "1.2",
+                                "letterSpacing": "-0.01em",
+                                "fontWeight": "700"
+                        }
+                ],
+                "body-md": [
+                        "16px",
+                        {
+                                "lineHeight": "1.6",
+                                "letterSpacing": "-0.01em",
+                                "fontWeight": "400"
+                        }
+                ],
+                "headline-h2": [
+                        "24px",
+                        {
+                                "lineHeight": "1.3",
+                                "letterSpacing": "-0.01em",
+                                "fontWeight": "600"
+                        }
+                ],
+                "label-sm": [
+                        "14px",
+                        {
+                                "lineHeight": "1.2",
+                                "letterSpacing": "0.02em",
+                                "fontWeight": "600"
+                        }
+                ],
+                "headline-h1-mobile": [
+                        "28px",
+                        {
+                                "lineHeight": "1.2",
+                                "letterSpacing": "-0.01em",
+                                "fontWeight": "700"
+                        }
+                ],
+                "body-lg": [
+                        "18px",
+                        {
+                                "lineHeight": "1.6",
+                                "letterSpacing": "-0.01em",
+                                "fontWeight": "400"
+                        }
+                ],
+                "script-accent": [
+                        "20px",
+                        {
+                                "lineHeight": "1.2",
+                                "fontWeight": "400"
+                        }
+                ]
+        }
+},
+    },
+  }
+</script>
+<style>
+        .menu-card-hover:hover img {
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body class="bg-[#f2f0eb] text-on-surface font-body-md antialiased selection:bg-primary-fixed selection:text-on-primary-fixed">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 backdrop-blur-md bg-surface/80 border-b border-outline-variant/30">
+<div class="flex justify-between items-center px-6 md:px-16 py-4 max-w-container-max mx-auto">
+<a href="index.html" class="font-display-serif text-[28px] tracking-wide text-primary hover:opacity-80 transition-opacity">
+                PARADISE
+            </a>
+<div class="hidden md:flex items-center gap-8">
+<a class="font-label-sm text-label-sm uppercase text-on-surface-variant hover:text-primary transition-colors duration-300" href="index.html">Home</a>
+<a class="font-label-sm text-label-sm uppercase text-primary border-b-2 border-primary pb-1 transition-all duration-300" href="menu.html">The Menu</a>
+<a class="font-label-sm text-label-sm uppercase text-on-surface-variant hover:text-primary transition-colors duration-300" href="index.html#story">Our Story</a>
+<a class="font-label-sm text-label-sm uppercase text-on-surface-variant hover:text-primary transition-colors duration-300" href="booking.html">Reservations</a>
+<a class="font-label-sm text-label-sm uppercase text-on-surface-variant hover:text-primary transition-colors duration-300" href="login.html">Login</a>
+</div>
+<div class="flex items-center gap-4">
+<button class="hidden md:block font-label-sm text-label-sm uppercase border-2 border-primary rounded-full px-6 py-2 text-primary hover:bg-primary hover:text-white transition-all duration-300">
+                    Order Online
+                </button>
+<button class="text-primary hover:text-secondary transition-colors relative" onclick="window.location.href='cart.html'">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">shopping_bag</span>
+<span id="cart-badge" class="hidden absolute -top-1 -right-1 bg-red-500 text-white text-[10px] w-4 h-4 rounded-full flex items-center justify-center font-bold">0</span>
+</button>
+</div>
+</div>
+</nav>
+<!-- Header Section -->
+<header class="pt-[160px] pb-[96px] px-6 md:px-16 max-w-container-max mx-auto text-center">
+<h1 class="font-display-serif text-4xl md:text-6xl text-primary mb-6">The Royal Feast</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">A curation of our finest heritage recipes, prepared with reverence for tradition and an eye for contemporary elegance.</p>
+</header>
+<!-- Category Navigation -->
+<div class="px-6 md:px-16 max-w-container-max mx-auto mb-[96px]">
+<div class="flex flex-wrap justify-center gap-4 md:gap-12 border-b border-outline-variant/50 pb-4">
+<button class="font-headline-h2 text-headline-h2 text-[#006241] border-b-2 border-[#006241] pb-2 uppercase tracking-wide" onclick="document.getElementById('tandoori').scrollIntoView({behavior:'smooth'})">Tandoori</button>
+<button class="font-headline-h2 text-headline-h2 text-on-surface-variant hover:text-[#006241] transition-colors pb-2 uppercase tracking-wide" onclick="document.getElementById('curry').scrollIntoView({behavior:'smooth'})">Curry / Gravy</button>
+<button class="font-headline-h2 text-headline-h2 text-on-surface-variant hover:text-[#006241] transition-colors pb-2 uppercase tracking-wide" onclick="document.getElementById('breads').scrollIntoView({behavior:'smooth'})">Breads</button>
+<button class="font-headline-h2 text-headline-h2 text-on-surface-variant hover:text-[#006241] transition-colors pb-2 uppercase tracking-wide" onclick="document.getElementById('starters').scrollIntoView({behavior:'smooth'})">Starters / Others</button>
+</div>
+</div>
+<!-- Menu Grid -->
+<main class="px-6 md:px-16 max-w-container-max mx-auto pb-[160px] space-y-16">
+
+    <!-- Tandoori -->
+    <section id="tandoori">
+        <h2 class="font-display-serif text-3xl text-primary mb-8 border-b border-outline-variant/30 pb-4">Tandoori</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+            <!-- Chicken Tikka -->
+            <div class="group bg-white overflow-hidden menu-card-hover flex flex-col h-full rounded-[12px] shadow-md shadow-black/5">
+                <div class="relative h-48 overflow-hidden rounded-t-[12px]">
+                    <img class="w-full h-full object-cover transition-transform duration-700 ease-in-out group-hover:scale-105" src="images/chicken_tikka_1783084379436.png" alt="Chicken Tikka"/>
+                </div>
+                <div class="p-6 flex flex-col flex-grow">
+                    <div class="flex justify-between items-start mb-4">
+                        <h3 class="font-headline-h2 text-headline-h2 text-on-surface">Chicken Tikka (BL)</h3>
+                        <span class="font-headline-h2 text-headline-h2 text-[#006241]">₹160 / ₹300</span>
+                    </div>
+                    <button class="w-full mt-auto font-label-sm text-label-sm tracking-wide uppercase rounded-full bg-[#00754A] text-white hover:bg-[#006241] py-3 transition-colors duration-300" onclick="addToCart('Chicken Tikka (BL)', 160)">Add to Feast</button>
+                </div>
+            </div>
+
+            <!-- Tandoori Kabab -->
+            <div class="group bg-white overflow-hidden menu-card-hover flex flex-col h-full rounded-[12px] shadow-md shadow-black/5">
+                <div class="relative h-48 overflow-hidden rounded-t-[12px]">
+                    <img class="w-full h-full object-cover transition-transform duration-700 ease-in-out group-hover:scale-105" src="images/tandoori_kabab.png" alt="Tandoori Kabab"/>
+                </div>
+                <div class="p-6 flex flex-col flex-grow">
+                    <div class="flex justify-between items-start mb-4">
+                        <h3 class="font-headline-h2 text-headline-h2 text-on-surface">Tandoori Kabab</h3>
+                        <span class="font-headline-h2 text-headline-h2 text-[#006241]">₹140 / ₹260</span>
+                    </div>
+                    <button class="w-full mt-auto font-label-sm text-label-sm tracking-wide uppercase rounded-full bg-[#00754A] text-white hover:bg-[#006241] py-3 transition-colors duration-300" onclick="addToCart('Tandoori Kabab', 140)">Add to Feast</button>
+                </div>
+            </div>
+
+            <!-- Malai Tikka -->
+            <div class="group bg-white overflow-hidden menu-card-hover flex flex-col h-full rounded-[12px] shadow-md shadow-black/5">
+                <div class="relative h-48 overflow-hidden rounded-t-[12px]">
+                    <img class="w-full h-full object-cover transition-transform duration-700 ease-in-out group-hover:scale-105" src="https://images.unsplash.com/photo-1565557623262-b51c2513a641?w=600&auto=format&fit=crop" alt="Malai Tikka"/>
+                </div>
+                <div class="p-6 flex flex-col flex-grow">
+                    <div class="flex justify-between items-start mb-4">
+                        <h3 class="font-headline-h2 text-headline-h2 text-on-surface">Malai Tikka (BL)</h3>
+                        <span class="font-headline-h2 text-headline-h2 text-[#006241]">₹160 / ₹300</span>
+                    </div>
+                    <button class="w-full mt-auto font-label-sm text-label-sm tracking-wide uppercase rounded-full bg-[#00754A] text-white hover:bg-[#006241] py-3 transition-colors duration-300" onclick="addToCart('Malai Tikka (BL)', 160)">Add to Feast</button>
+                </div>
+            </div>
+
+            <!-- Hariyali Kabab -->
+            <div class="group bg-white overflow-hidden menu-card-hover flex flex-col h-full rounded-[12px] shadow-md shadow-black/5">
+                <div class="relative h-48 overflow-hidden rounded-t-[12px]">
+                    <img class="w-full h-full object-cover transition-transform duration-700 ease-in-out group-hover:scale-105" src="https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?w=600&auto=format&fit=crop" alt="Hariyali Kabab"/>
+                </div>
+                <div class="p-6 flex flex-col flex-grow">
+                    <div class="flex justify-between items-start mb-4">
+                        <h3 class="font-headline-h2 text-headline-h2 text-on-surface">Hariyali Kabab</h3>
+                        <span class="font-headline-h2 text-headline-h2 text-[#006241]">₹140 / ₹260</span>
+                    </div>
+                    <button class="w-full mt-auto font-label-sm text-label-sm tracking-wide uppercase rounded-full bg-[#00754A] text-white hover:bg-[#006241] py-3 transition-colors duration-300" onclick="addToCart('Hariyali Kabab', 140)">Add to Feast</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Curry / Gravy -->
+    <section id="curry">
+        <h2 class="font-display-serif text-3xl text-primary mb-8 border-b border-outline-variant/30 pb-4">Curry / Gravy</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+            <!-- Paneer Butter Masala -->
+            <div class="group bg-white overflow-hidden menu-card-hover flex flex-col h-full rounded-[12px] shadow-md shadow-black/5">
+                <div class="relative h-48 overflow-hidden rounded-t-[12px]">
+                    <img class="w-full h-full object-cover transition-transform duration-700 ease-in-out group-hover:scale-105" src="images/paneer_butter_masala_1783084390133.png" alt="Paneer Butter Masala"/>
+                </div>
+                <div class="p-6 flex flex-col flex-grow">
+                    <div class="flex justify-between items-start mb-4">
+                        <h3 class="font-headline-h2 text-headline-h2 text-on-surface">Paneer Butter Masala</h3>
+                        <span class="font-headline-h2 text-headline-h2 text-[#006241]">₹130</span>
+                    </div>
+                    <button class="w-full mt-auto font-label-sm text-label-sm tracking-wide uppercase rounded-full bg-[#00754A] text-white hover:bg-[#006241] py-3 transition-colors duration-300" onclick="addToCart('Paneer Butter Masala', 130)">Add to Feast</button>
+                </div>
+            </div>
+
+            <!-- Mutton Rogan Josh -->
+            <div class="group bg-white overflow-hidden menu-card-hover flex flex-col h-full rounded-[12px] shadow-md shadow-black/5">
+                <div class="relative h-48 overflow-hidden rounded-t-[12px]">
+                    <img class="w-full h-full object-cover transition-transform duration-700 ease-in-out group-hover:scale-105" src="images/mutton_rogan_josh_1783084401273.png" alt="Mutton Rogan Josh"/>
+                </div>
+                <div class="p-6 flex flex-col flex-grow">
+                    <div class="flex justify-between items-start mb-4">
+                        <h3 class="font-headline-h2 text-headline-h2 text-on-surface">Mutton Rogan Josh</h3>
+                        <span class="font-headline-h2 text-headline-h2 text-[#006241]">₹250</span>
+                    </div>
+                    <button class="w-full mt-auto font-label-sm text-label-sm tracking-wide uppercase rounded-full bg-[#00754A] text-white hover:bg-[#006241] py-3 transition-colors duration-300" onclick="addToCart('Mutton Rogan Josh', 250)">Add to Feast</button>
+                </div>
+            </div>
+
+            <!-- Chicken Butter Masala -->
+            <div class="group bg-white overflow-hidden menu-card-hover flex flex-col h-full rounded-[12px] shadow-md shadow-black/5">
+                <div class="relative h-48 overflow-hidden rounded-t-[12px]">
+                    <img class="w-full h-full object-cover transition-transform duration-700 ease-in-out group-hover:scale-105" src="https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?w=600&auto=format&fit=crop" alt="Chicken Butter Masala"/>
+                </div>
+                <div class="p-6 flex flex-col flex-grow">
+                    <div class="flex justify-between items-start mb-4">
+                        <h3 class="font-headline-h2 text-headline-h2 text-on-surface">Chicken Butter Masala</h3>
+                        <span class="font-headline-h2 text-headline-h2 text-[#006241]">₹160 / ₹170</span>
+                    </div>
+                    <button class="w-full mt-auto font-label-sm text-label-sm tracking-wide uppercase rounded-full bg-[#00754A] text-white hover:bg-[#006241] py-3 transition-colors duration-300" onclick="addToCart('Chicken Butter Masala', 160)">Add to Feast</button>
+                </div>
+            </div>
+
+            <!-- Chicken Kadai -->
+            <div class="group bg-white overflow-hidden menu-card-hover flex flex-col h-full rounded-[12px] shadow-md shadow-black/5">
+                <div class="relative h-48 overflow-hidden rounded-t-[12px]">
+                    <img class="w-full h-full object-cover transition-transform duration-700 ease-in-out group-hover:scale-105" src="https://images.unsplash.com/photo-1574484284002-952d92456975?w=600&auto=format&fit=crop" alt="Chicken Kadai"/>
+                </div>
+                <div class="p-6 flex flex-col flex-grow">
+                    <div class="flex justify-between items-start mb-4">
+                        <h3 class="font-headline-h2 text-headline-h2 text-on-surface">Chicken Kadai</h3>
+                        <span class="font-headline-h2 text-headline-h2 text-[#006241]">₹150 / ₹160</span>
+                    </div>
+                    <button class="w-full mt-auto font-label-sm text-label-sm tracking-wide uppercase rounded-full bg-[#00754A] text-white hover:bg-[#006241] py-3 transition-colors duration-300" onclick="addToCart('Chicken Kadai', 150)">Add to Feast</button>
+                </div>
+            </div>
+
+            <!-- Dal Butter Fry -->
+            <div class="group bg-white overflow-hidden menu-card-hover flex flex-col h-full rounded-[12px] shadow-md shadow-black/5">
+                <div class="relative h-48 overflow-hidden rounded-t-[12px]">
+                    <img class="w-full h-full object-cover transition-transform duration-700 ease-in-out group-hover:scale-105" src="https://images.unsplash.com/photo-1546833998-877b37c2e5c6?w=600&auto=format&fit=crop" alt="Dal Butter Fry"/>
+                </div>
+                <div class="p-6 flex flex-col flex-grow">
+                    <div class="flex justify-between items-start mb-4">
+                        <h3 class="font-headline-h2 text-headline-h2 text-on-surface">Dal Butter Fry</h3>
+                        <span class="font-headline-h2 text-headline-h2 text-[#006241]">₹90</span>
+                    </div>
+                    <button class="w-full mt-auto font-label-sm text-label-sm tracking-wide uppercase rounded-full bg-[#00754A] text-white hover:bg-[#006241] py-3 transition-colors duration-300" onclick="addToCart('Dal Butter Fry', 90)">Add to Feast</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Breads -->
+    <section id="breads">
+        <h2 class="font-display-serif text-3xl text-primary mb-8 border-b border-outline-variant/30 pb-4">Breads</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+            <!-- Butter Naan -->
+            <div class="group bg-white overflow-hidden menu-card-hover flex flex-col h-full rounded-[12px] shadow-md shadow-black/5">
+                <div class="relative h-48 overflow-hidden rounded-t-[12px]">
+                    <img class="w-full h-full object-cover transition-transform duration-700 ease-in-out group-hover:scale-105" src="https://images.unsplash.com/photo-1601050690597-df0568f70950?w=600&auto=format&fit=crop" alt="Butter Naan"/>
+                </div>
+                <div class="p-6 flex flex-col flex-grow">
+                    <div class="flex justify-between items-start mb-4">
+                        <h3 class="font-headline-h2 text-headline-h2 text-on-surface">Butter Naan</h3>
+                        <span class="font-headline-h2 text-headline-h2 text-[#006241]">₹35</span>
+                    </div>
+                    <button class="w-full mt-auto font-label-sm text-label-sm tracking-wide uppercase rounded-full bg-[#00754A] text-white hover:bg-[#006241] py-3 transition-colors duration-300" onclick="addToCart('Butter Naan', 35)">Add to Feast</button>
+                </div>
+            </div>
+
+            <!-- Tandoori Roti -->
+            <div class="group bg-white overflow-hidden menu-card-hover flex flex-col h-full rounded-[12px] shadow-md shadow-black/5">
+                <div class="relative h-48 overflow-hidden rounded-t-[12px]">
+                    <img class="w-full h-full object-cover transition-transform duration-700 ease-in-out group-hover:scale-105" src="https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8?w=600&auto=format&fit=crop" alt="Tandoori Roti"/>
+                </div>
+                <div class="p-6 flex flex-col flex-grow">
+                    <div class="flex justify-between items-start mb-4">
+                        <h3 class="font-headline-h2 text-headline-h2 text-on-surface">Tandoori Roti</h3>
+                        <span class="font-headline-h2 text-headline-h2 text-[#006241]">₹20</span>
+                    </div>
+                    <button class="w-full mt-auto font-label-sm text-label-sm tracking-wide uppercase rounded-full bg-[#00754A] text-white hover:bg-[#006241] py-3 transition-colors duration-300" onclick="addToCart('Tandoori Roti', 20)">Add to Feast</button>
+                </div>
+            </div>
+
+            <!-- Paneer Paratha -->
+            <div class="group bg-white overflow-hidden menu-card-hover flex flex-col h-full rounded-[12px] shadow-md shadow-black/5">
+                <div class="relative h-48 overflow-hidden rounded-t-[12px]">
+                    <img class="w-full h-full object-cover transition-transform duration-700 ease-in-out group-hover:scale-105" src="https://images.unsplash.com/photo-1585937421612-70a008356fbe?w=600&auto=format&fit=crop" alt="Paneer Paratha"/>
+                </div>
+                <div class="p-6 flex flex-col flex-grow">
+                    <div class="flex justify-between items-start mb-4">
+                        <h3 class="font-headline-h2 text-headline-h2 text-on-surface">Paneer Paratha</h3>
+                        <span class="font-headline-h2 text-headline-h2 text-[#006241]">₹90</span>
+                    </div>
+                    <button class="w-full mt-auto font-label-sm text-label-sm tracking-wide uppercase rounded-full bg-[#00754A] text-white hover:bg-[#006241] py-3 transition-colors duration-300" onclick="addToCart('Paneer Paratha', 90)">Add to Feast</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Starters / Others -->
+    <section id="starters">
+        <h2 class="font-display-serif text-3xl text-primary mb-8 border-b border-outline-variant/30 pb-4">Starters / Others</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+            <!-- Chicken Lollipop -->
+            <div class="group bg-white overflow-hidden menu-card-hover flex flex-col h-full rounded-[12px] shadow-md shadow-black/5">
+                <div class="relative h-48 overflow-hidden rounded-t-[12px]">
+                    <img class="w-full h-full object-cover transition-transform duration-700 ease-in-out group-hover:scale-105" src="https://images.unsplash.com/photo-1606755962773-d324e0a13086?w=600&auto=format&fit=crop" alt="Chicken Lollipop"/>
+                </div>
+                <div class="p-6 flex flex-col flex-grow">
+                    <div class="flex justify-between items-start mb-4">
+                        <h3 class="font-headline-h2 text-headline-h2 text-on-surface">Chicken Lollipop</h3>
+                        <span class="font-headline-h2 text-headline-h2 text-[#006241]">₹140</span>
+                    </div>
+                    <button class="w-full mt-auto font-label-sm text-label-sm tracking-wide uppercase rounded-full bg-[#00754A] text-white hover:bg-[#006241] py-3 transition-colors duration-300" onclick="addToCart('Chicken Lollipop', 140)">Add to Feast</button>
+                </div>
+            </div>
+
+            <!-- Hyderabadi Biriyani Rice -->
+            <div class="group bg-white overflow-hidden menu-card-hover flex flex-col h-full rounded-[12px] shadow-md shadow-black/5">
+                <div class="relative h-48 overflow-hidden rounded-t-[12px]">
+                    <img class="w-full h-full object-cover transition-transform duration-700 ease-in-out group-hover:scale-105" src="images/hyderabadi_biryani_1783084412314.png" alt="Hyderabadi Biryani Rice"/>
+                </div>
+                <div class="p-6 flex flex-col flex-grow">
+                    <div class="flex justify-between items-start mb-4">
+                        <h3 class="font-headline-h2 text-headline-h2 text-on-surface">Hyderabadi Biriyani Rice</h3>
+                        <span class="font-headline-h2 text-headline-h2 text-[#006241]">₹80</span>
+                    </div>
+                    <button class="w-full mt-auto font-label-sm text-label-sm tracking-wide uppercase rounded-full bg-[#00754A] text-white hover:bg-[#006241] py-3 transition-colors duration-300" onclick="addToCart('Hyderabadi Biriyani Rice', 80)">Add to Feast</button>
+                </div>
+            </div>
+
+            <!-- Chicken Shawarma Roll -->
+            <div class="group bg-white overflow-hidden menu-card-hover flex flex-col h-full rounded-[12px] shadow-md shadow-black/5">
+                <div class="relative h-48 overflow-hidden rounded-t-[12px]">
+                    <img class="w-full h-full object-cover transition-transform duration-700 ease-in-out group-hover:scale-105" src="https://images.unsplash.com/photo-1530469912745-a215c6b256ea?w=600&auto=format&fit=crop" alt="Chicken Shawarma Roll"/>
+                </div>
+                <div class="p-6 flex flex-col flex-grow">
+                    <div class="flex justify-between items-start mb-4">
+                        <h3 class="font-headline-h2 text-headline-h2 text-on-surface">Chicken Shawarma Roll</h3>
+                        <span class="font-headline-h2 text-headline-h2 text-[#006241]">₹70</span>
+                    </div>
+                    <button class="w-full mt-auto font-label-sm text-label-sm tracking-wide uppercase rounded-full bg-[#00754A] text-white hover:bg-[#006241] py-3 transition-colors duration-300" onclick="addToCart('Chicken Shawarma Roll', 70)">Add to Feast</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+</main>
+<!-- Footer -->
+<footer class="w-full py-20 bg-[#1E3932] text-white border-t border-primary/20 fade-in duration-700">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-8 px-6 md:px-16 max-w-container-max mx-auto">
+<div class="col-span-1 md:col-span-2 flex flex-col justify-between">
+<div class="font-display-serif text-3xl text-white opacity-90 mb-8">PARADISE</div>
+<p class="font-body-md text-body-md text-white/80">© 2024 Paradise Foods. All rights reserved.</p>
+</div>
+<div class="col-span-1 flex flex-col gap-4">
+<a class="font-label-sm text-label-sm uppercase text-white/80 hover:text-white transition-colors" href="#">Privacy Policy</a>
+<a class="font-label-sm text-label-sm uppercase text-white/80 hover:text-white transition-colors" href="#">Terms of Service</a>
+</div>
+<div class="col-span-1 flex flex-col gap-4">
+<a class="font-label-sm text-label-sm uppercase text-white/80 hover:text-white transition-colors" href="#">Accessibility</a>
+<a class="font-label-sm text-label-sm uppercase text-white/80 hover:text-white transition-colors" href="index.html">Home</a>
+</div>
+</div>
+</footer>
+
+<script>
+function addToCart(name, price) {
+    let cart = JSON.parse(localStorage.getItem('paradiseCart') || '[]');
+    const existing = cart.find(i => i.name === name);
+    if (existing) {
+        existing.qty++;
+    } else {
+        cart.push({ name, price, qty: 1 });
+    }
+    localStorage.setItem('paradiseCart', JSON.stringify(cart));
+    showToast(name + ' added to your feast!');
+    updateCartBadge();
+}
+
+function updateCartBadge() {
+    let cart = JSON.parse(localStorage.getItem('paradiseCart') || '[]');
+    const total = cart.reduce((s, i) => s + i.qty, 0);
+    const badge = document.getElementById('cart-badge');
+    if (badge) {
+        badge.textContent = total;
+        badge.classList.toggle('hidden', total === 0);
+    }
+}
+
+function showToast(msg) {
+    let toast = document.getElementById('cart-toast');
+    if (!toast) {
+        toast = document.createElement('div');
+        toast.id = 'cart-toast';
+        toast.className = 'fixed bottom-8 left-1/2 -translate-x-1/2 bg-[#00482f] text-white px-6 py-3 rounded-full shadow-xl font-label-sm text-sm z-[999] transition-all duration-500 opacity-0 translate-y-4';
+        document.body.appendChild(toast);
+    }
+    toast.textContent = '✓ ' + msg;
+    toast.classList.remove('opacity-0', 'translate-y-4');
+    toast.classList.add('opacity-100', 'translate-y-0');
+    clearTimeout(toast._timer);
+    toast._timer = setTimeout(() => {
+        toast.classList.add('opacity-0', 'translate-y-4');
+        toast.classList.remove('opacity-100', 'translate-y-0');
+    }, 2500);
+}
+
+document.addEventListener('DOMContentLoaded', updateCartBadge);
+</script>
+</body></html>
